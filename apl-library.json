@@ -1,0 +1,20 @@
+{
+  "name": "datetype",
+  "package": "datetype",
+  "version": "1.0.0",
+  "title": "مكتبة datetype — مكتبة datetype للغة APL للغة APL",
+  "description": "مكتبة datetype للغة APL. كلمات عربية للغة APL تلف حزمة datetype.",
+  "entry": "datetype_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datetype"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datetype"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datetype"
+}
