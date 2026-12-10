@@ -1,20 +1,20 @@
 {
-  "name": "datetype",
-  "package": "datetype",
-  "version": "1.0.0",
-  "title": "مكتبة datetype للغة APL",
-  "description": "مكتبة datetype للغة APL. كلمات عربية للغة APL تلف حزمة datetype.",
-  "entry": "datetype_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datetype"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datetype"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datetype"
+ "name": "datetype",
+ "package": "datetype",
+ "version": "1.0.0",
+ "title": "مكتبة datetype للغة APL",
+ "description": "أنواع تاريخ ووقت أكثر صرامة بأسماء عربية: الكائنات الواعية بالمنطقة الزمنية.",
+ "entry": "datetype_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datetype"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datetype"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datetype"
 }
